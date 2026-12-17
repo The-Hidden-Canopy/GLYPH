@@ -1,5 +1,23 @@
 # GLYPH
 
+[English](#english-overview) · [简体中文](#简体中文) · [日本語](#日本語) · [Français](#français)
+
+### English overview
+
+GLYPH is an open protocol for offline data transfer through visible display pixels. The public repository contains an early reference implementation with local length and SHA-256 verification.
+
+### 简体中文
+
+GLYPH 是一种利用屏幕上的可见像素离线传输数据的开放协议。公开仓库提供早期参考实现，可在本地校验数据长度和 SHA-256 摘要。
+
+### 日本語
+
+GLYPH は、画面上の可視ピクセルを使ってオフラインでデータを転送するためのオープンなプロトコルです。公開リポジトリには、データ長と SHA-256 をローカルで検証する初期の参照実装が含まれています。
+
+### Français
+
+GLYPH est un protocole ouvert de transfert de données hors ligne par les pixels visibles d’un écran. Le dépôt public contient une première implémentation de référence qui vérifie localement la longueur des données et leur empreinte SHA-256.
+
 Open Optical Data Transport Protocol — reference implementation foundation.
 
 GLYPH transports arbitrary binary objects over visible display pixels and
